@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff;
+    color: #0B1D3A;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    margin: 0;
+    padding: 0;
+  }
+  #root { width: 100%; max-width: 100%; margin: 0; text-align: left; border: none; }
+}
+
+@layer components {
+  .container-custom { @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8; }
+  .btn-navy {
+    @apply inline-flex items-center gap-2 bg-navy text-white px-7 py-3.5 rounded-full font-semibold text-sm tracking-wide hover:bg-navy-light transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-0.5;
+  }
+  .btn-gold {
+    @apply inline-flex items-center gap-2 bg-gold text-white px-7 py-3.5 rounded-full font-semibold text-sm tracking-wide hover:bg-gold-light transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-0.5;
+  }
+  .btn-outline-white {
+    @apply inline-flex items-center gap-2 border-2 border-white text-white px-7 py-3.5 rounded-full font-semibold text-sm tracking-wide hover:bg-white hover:text-navy transition-all duration-300;
+  }
+  .btn-outline-navy {
+    @apply inline-flex items-center gap-2 border-2 border-navy text-navy px-7 py-3.5 rounded-full font-semibold text-sm tracking-wide hover:bg-navy hover:text-white transition-all duration-300;
+  }
+  .btn-outline-gold {
+    @apply inline-flex items-center gap-2 border-2 border-gold text-gold px-7 py-3.5 rounded-full font-semibold text-sm tracking-wide hover:bg-gold hover:text-white transition-all duration-300;
+  }
+  .section-label { @apply text-gold font-semibold text-xs tracking-widest uppercase; }
+  .section-title { @apply font-playfair text-3xl md:text-4xl lg:text-5xl font-bold text-navy leading-tight; }
+  .section-subtitle { @apply text-gray-500 text-base md:text-lg leading-relaxed; }
+  .card-hover { @apply transition-all duration-300 hover:shadow-2xl hover:-translate-y-1; }
+  .input-field {
+    @apply w-full border border-gray-200 rounded-xl px-4 py-3 text-sm text-navy placeholder-gray-400 bg-white focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20 transition-all duration-200;
+  }
+  .page-hero { @apply bg-navy py-28 relative overflow-hidden; }
+}
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #C9A96E; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #A88445; }
